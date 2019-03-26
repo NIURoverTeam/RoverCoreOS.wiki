@@ -1,5 +1,3 @@
-# I<sup>2</sup>C Development Crash Course
-
 ## Orbitty Carrier Pin Layout
 
 |      |    |
