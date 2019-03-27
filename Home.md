@@ -2,8 +2,11 @@
 Welcome to the RoverCoreOS wiki!
 
 # Table of Contents
-* [Quick Intro to Bash](Quick-Intro-to-Bash)
+* [Bash Crash Course](Bash-Crash-Course)
 
 ## Imported (unsorted) Documentation
 * [I2C Development Crash Course](I2C-Development-Crash-Course)
 * [Controller Mappings](Controller-Mappings)
+
+## Meta
+* [Writing Documentation](Writing-Documentation)
