@@ -7,7 +7,7 @@ Welcome to the RoverCoreOS wiki!
 * [I2C Development Crash Course](I2C-Development-Crash-Course)
 
 ## Reference Material
-* [Create New Linux Users](Create-New-Linux-Users)
+* [Creating New Linux Users](Creating-New-Linux-Users)
 * [Controller Mappings](Controller-Mappings)
 
 ## Meta
