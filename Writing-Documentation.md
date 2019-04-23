@@ -6,19 +6,21 @@ In the event that you determine creating a new page is the best option, use the 
 ### Naming a Page
 Page titles are defined by the name of the file.  Dashes (minus signs) will be replaced by spaces by GitHub's wiki when displaying the title in the sidebar or above the page, and should be used instead of spaces.  Try to keep the title as short but descriptive as possible.
 
+*(Note: You should add a `.md` extension if using git instead of the online GitHub interface.)*
+
 GOOD page names:
 
-* `Bash-Crash-Course.md`
-* `Writing-Documentation.md`
-* `Quick-Guide-to-Linux.md`
+* `Bash-Crash-Course`
+* `Writing-Documentation`
+* `Quick-Guide-to-Linux`
 
 Bad page names:
 
-* `quickguideforopeningfilesinwslvirtualized.md`  
+* `quickguideforopeningfilesinwslvirtualized`  
   *Why is this bad?* - Use short names and put dashes between words.
-* `notes.md`  
+* `notes`  
   *Why is this bad?* - Use descriptive names.
-* `GitHub Crash Course.md`  
+* `GitHub Crash Course`  
   *Why is this bad?* - Use dashes instead of spaces.
 
 ### Linking the Page
