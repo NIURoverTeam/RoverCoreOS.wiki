@@ -9,6 +9,7 @@ Welcome to the RoverCoreOS wiki!
 ## Reference Material
 * [Creating New Linux Users](Creating-New-Linux-Users)
 * [Controller Mappings](Controller-Mappings)
+* [Computer Vision with Tensorflow](Computer-Vision-with-Tensorflow)
 
 ## Meta
 * [Writing Documentation](Writing-Documentation)
