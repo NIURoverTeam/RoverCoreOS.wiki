@@ -12,4 +12,5 @@ Welcome to the RoverCoreOS wiki!
 * [Computer Vision with Tensorflow](Computer-Vision-with-Tensorflow)
 
 ## Meta
-* [Writing Documentation](Writing-Documentation)
+* Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
+* Guide for how to write documentation: [Guide To Markdown](Guide-To-Markdown)
