@@ -32,7 +32,21 @@ As a matter of preference, I would recommend relegating the use of **bolding** a
 |--|--|
 |markup language|A system for marking or tagging text to indicate logical structure (such as paragraphs) and give instructions for display it.|
 
-## Quick Reference (Markdown for the Above Sections)
+## Quick Reference
+|markdown|result|
+|--|--|
+|`*italic*`|*italic*|
+|`**bold**`|**bold**|
+|`` `code line` ``|`code line`|
+|`## Big Header with line under it`||
+|`### Little Header`||
+|`~~strikethrough~~`|~~strikethrough~~|
+|`* List Item`||
+|`[link text](http://github.com/)`|[link text](http://github.com/)|
+|`> Quote`||
+|`:thumbsup:`|:thumbsup:|
+
+## Example (Markdown for the Above Sections)
 
 ````
 ## Links
