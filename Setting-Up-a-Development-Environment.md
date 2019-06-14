@@ -1,4 +1,4 @@
-**WIP**
+:warning::construction:Under Construction:construction::warning:
 
 ### Setting up ROS
 Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself).
