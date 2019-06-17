@@ -11,6 +11,7 @@ Welcome to the RoverCoreOS wiki!
 * [Creating New Linux Users](Creating-New-Linux-Users)
 * [Controller Mappings](Controller-Mappings)
 * [Computer Vision with Tensorflow](Computer-Vision-with-Tensorflow)
+* [Setting Up the TX2](Setting-Up-the-TX2)
 
 ## Meta
 * Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
