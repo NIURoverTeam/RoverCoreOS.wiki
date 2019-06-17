@@ -6,6 +6,7 @@ Welcome to the RoverCoreOS wiki!
 * [TODO: Bash Crash Course](Bash-Crash-Course)
 * [Setting Up a Development Environment](Setting-Up-a-Development-Environment)
 * [I2C Development Crash Course](I2C-Development-Crash-Course)
+* [ROS Crash Course](ROS-Crash-Course)
 
 ## Reference Material
 * [Creating New Linux Users](Creating-New-Linux-Users)
