@@ -26,3 +26,7 @@ Once you have a working Linux distro, you can install a version of ROS. We curre
 * **[ROS Melodic Install Page](http://wiki.ros.org/melodic/Installation)**
 
 Follow the instructions for your current OS.
+
+## Docker and Docker Containers
+
+## Condas
