@@ -4,7 +4,7 @@
 
 ## Setting up a Linux Distro
 
-Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself). If you use a Mac, you can get by with [Homebrew](https://brew.sh/) in many cases. Alternatively, you can run ROS inside a container using Docker (skip to the `Docker` section below).
+Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself). If you use a Mac, you can get by with [Homebrew](https://brew.sh/) in many cases. Alternatively, you can run ROS inside a container using Docker (skip to the `Docker and Containers` section below).
 
 ### Ubuntu 
 
@@ -30,7 +30,7 @@ Once you have a working Linux distro, you can install a version of ROS. We curre
 
 Follow the instructions for your current OS. Once installed, consider checking out our [ROS Crash Course](ROS-Crash-Course).
 
-## Docker and Docker Containers
+## Docker and Containers
 
 Docker is a containerization tool, which allows a user to run sandboxed software environments on any host machine. Less resource intensive and more flexible than Virtual Machines, Docker enables users to run fully featured ROS environments on any operating system as if they had a Linux machine, with support for prebuilt images and volume, network, and device mounting. Even if you already have a working Linux Environment (Full install, dual boot, VM, or WSL/Homebrew), Docker offers a number of advantages (the ability to quickly swap between ROS Versions and software environments/configurations, as well as the option to experiment in a controlled, easily resettable sandbox chief among them)
 
