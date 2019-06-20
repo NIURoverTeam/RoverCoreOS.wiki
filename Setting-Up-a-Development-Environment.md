@@ -6,7 +6,8 @@
 
 Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself). If you use a Mac, you can get by with [Homebrew](https://brew.sh/) in many cases. Alternatively, you can run ROS inside a container using Docker (skip to the `Docker` section below).
 
-Ways to Run Ubuntu:
+### Ubuntu 
+
 1. Install [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop?_ga=2.113944196.2087599972.1560729312-956563478.1560729312#0) on a laptop or desktop. You'll want at least version 16.04
 1. Use a Virtual Machine
     1. Install [VMWare Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0) on Windows or [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
