@@ -4,7 +4,7 @@
 
 ## Setting up a Linux Distro
 
-Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself). If you use a Mac, you can get by with [Homebrew](https://brew.sh/) in many cases.
+Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself). If you use a Mac, you can get by with [Homebrew](https://brew.sh/) in many cases. Alternatively, you can run ROS inside a container using Docker (skip to the `Docker` section below).
 
 Ways to Run Ubuntu:
 1. Install [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop?_ga=2.113944196.2087599972.1560729312-956563478.1560729312#0) on a laptop or desktop. You'll want at least version 16.04
@@ -17,6 +17,8 @@ Ways to Run Ubuntu:
     1. Read the description carefully for instructions on how to install the components necessary for WSL.
     1. Follow said instructions.
 
+If you're unfamiliar with Linux or the command line, we recommend running through our [Bash Crash Course](Bash-Crash-Course)
+
 ## Installing ROS
 
 Once you have a working Linux distro, you can install a version of ROS. We currently target Kinetic, but you can develop using Lunar or Melodic as well.
@@ -25,8 +27,14 @@ Once you have a working Linux distro, you can install a version of ROS. We curre
 * **[ROS Lunar Install Page](http://wiki.ros.org/lunar/Installation)**
 * **[ROS Melodic Install Page](http://wiki.ros.org/melodic/Installation)**
 
-Follow the instructions for your current OS.
+Follow the instructions for your current OS. Once installed, consider checking out our [ROS Crash Course](ROS-Crash-Course).
 
 ## Docker and Docker Containers
 
-## Condas
+Docker is a containerization tool, which allows a user to run sandboxed software environments on any host machine. Less resource intensive and more flexible than Virtual Machines, Docker enables users to run fully featured ROS environments on any operating system as if they had a Linux machine, with support for prebuilt images and volume, network, and device mounting. Even if you already have a working Linux Environment (Full install, dual boot, VM, or WSL/Homebrew), Docker offers a number of advantages (the ability to quickly swap between ROS Versions and software environments/configurations, as well as the option to experiment in a controlled, easily resettable sandbox chief among them)
+
+To get started for Windows or Mac, follow the Docker Desktop [install instructions](https://www.docker.com/products/docker-desktop). Instructions for [Linux](https://docs.docker.com/install/linux/docker-ce/ubuntu/) are also available. Note that you will most likely need a free Docker Account.
+
+After you've successfully installed Docker, head to our [Docker Crash Course](Docker-Crash-Course).
+
+## Condas and Jupyter Notebooks/Lab
