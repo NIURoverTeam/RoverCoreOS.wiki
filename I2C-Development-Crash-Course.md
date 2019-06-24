@@ -4,7 +4,7 @@
 
 **Inter-Integrated Circuit (I<sup>2</sup>C)** 
 * Pronounced "Eye Squared See"
-* I<sup>2</sup>C is a hardware communications protocol which allows us to simply and efficiently transfer data between multiple devices.
+* A hardware communications protocol which allows us to simply and efficiently transfer data between multiple devices.
 * [Basics of the I<sup>2</sup>C Communication Protocol](http://www.circuitbasics.com/basics-of-the-i2c-communication-protocol/): A good primer to understand how the actual protocol works.
 
 ## Development Tips
