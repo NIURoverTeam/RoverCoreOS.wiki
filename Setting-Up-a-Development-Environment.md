@@ -6,17 +6,19 @@
 
 Rover 2.0 runs on the open source [Robotic Operating System](https://www.ros.org). To start developing with ROS, you'll need access to a Linux distro (preferably Ubuntu, as we run Ubuntu on the rover itself). If you use a Mac, you can get by with [Homebrew](https://brew.sh/) in many cases. Alternatively, you can run ROS inside a container using Docker (skip to the `Docker and Containers` section below).
 
-### Ubuntu 
+### Installing Ubuntu
 
-1. Install [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop?_ga=2.113944196.2087599972.1560729312-956563478.1560729312#0) on a laptop or desktop. You'll want at least version 16.04
+1. Install [Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop) on a laptop or desktop. You'll want at least version 16.04
 1. Use a Virtual Machine
     1. Install [VMWare Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0) on Windows or [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
     1. [Ubuntu VM Distros](https://www.osboxes.org/ubuntu/) - Choose at least 16.04.4, either VirtualBox for Mac or Vmware for Windows
+    1. Take note of the username and password in the "Info" tab and download the image you want
+    1. In your virtual machine software of choice, create a new virtual machine and, when you have the option, tell it to use an existing virtual disk and select the downloaded .iso
 1. Install Windows Subsystem for Linux (Windows only)
-    1. Go to the Microsoft Store and search for Linux.
-    1. Find Ubuntu.
-    1. Read the description carefully for instructions on how to install the components necessary for WSL.
+    1. Go to the [Ubuntu MS Store Page](https://www.microsoft.com/store/productId/9NBLGGH4MSV6)
+    1. Read the description carefully for instructions on how to install necessary components for WSL.
     1. Follow said instructions.
+    1. For a better terminal experience than the default cmd console, see [the Windows Terminal](https://www.microsoft.com/store/productId/9N0DX20HK701)
 
 If you're unfamiliar with Linux or the command line, we recommend running through our [Bash Crash Course](Bash-Crash-Course)
 
