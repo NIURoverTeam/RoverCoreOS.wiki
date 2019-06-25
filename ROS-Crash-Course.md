@@ -12,10 +12,32 @@ The best way to learn ROS is to dig into the extensive tutorials, linked above, 
 
 ### Recommended Tutorials to Get Started
 
+Note: These are *only* recommendations. If you want, you can certainly do more, and you should feel free to defer or entirely ignore tutorials that you don't think will be useful to you. The goal here is not to give you more homework than you already have, but to give you the resources you need to start developing as quickly as possible.
+
 * Beginner Level
-    * 1-10, 12, 13, 15-18
+    * [Installing and Configuring Your ROS Environment](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+    * [Navigating the ROS Filesystem](http://wiki.ros.org/ROS/Tutorials/NavigatingTheFilesystem)
+    * [Creating a ROS Package](http://wiki.ros.org/ROS/Tutorials/CreatingPackage)
+    * [Building a ROS Package](http://wiki.ros.org/ROS/Tutorials/BuildingPackages)
+    * [Understanding ROS Nodes](http://wiki.ros.org/ROS/Tutorials/UnderstandingNodes)
+    * [Understanding ROS Topics](http://wiki.ros.org/ROS/Tutorials/UnderstandingTopics)
+    * [Understanding ROS Services and Parameters](http://wiki.ros.org/ROS/Tutorials/UnderstandingServicesParams)
+    * [Using rqt_console and roslaunch](http://wiki.ros.org/ROS/Tutorials/UsingRqtconsoleRoslaunch)
+    * [Using rosed to edit files in ROS](http://wiki.ros.org/ROS/Tutorials/UsingRosEd)
+    * [Writing a Simple Publisher and Subscriber (Python)](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29)
+    * [Examining the Simple Publisher and Subscriber](http://wiki.ros.org/ROS/Tutorials/ExaminingPublisherSubscriber)
+    * [Examining the Simple Publisher and Subscriber](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29)
+    * [Examining the Simple Service and Client](http://wiki.ros.org/ROS/Tutorials/ExaminingServiceClient)
+    * [Recording and playing back data](http://wiki.ros.org/ROS/Tutorials/Recording%20and%20playing%20back%20data)
+    * [Getting started with roswtf](http://wiki.ros.org/ROS/Tutorials/Getting%20started%20with%20roswtf)
 * Intermediate Level
-    * 2-5
+    * [Managing System dependencies](http://wiki.ros.org/ROS/Tutorials/rosdep)
+    * [Roslaunch tips for large projects](http://wiki.ros.org/ROS/Tutorials/Roslaunch%20tips%20for%20larger%20projects)
+    * [Running ROS across multiple machines](http://wiki.ros.org/ROS/Tutorials/MultipleMachines)
+* Specific ROS Libraries/Packages
+    * [Modeling Robots with URDF](http://wiki.ros.org/urdf/Tutorials)
+    * [Visualization with Rviz](http://wiki.ros.org/visualization/Tutorials)
+    * [Navigation](http://wiki.ros.org/navigation/Tutorials)
 
 ## Other Links
 * [Robot Ignite Academy](https://www.robotigniteacademy.com/en/path/ros-for-beginners/): Good for if you don't have a machine that can run ROS, tutorials can be run entirely in the browser.
