@@ -42,3 +42,4 @@ Note: These are *only* recommendations. If you want, you can certainly do more, 
 ## Other Links
 * [Robot Ignite Academy](https://www.robotigniteacademy.com/en/path/ros-for-beginners/): Good for if you don't have a machine that can run ROS, tutorials can be run entirely in the browser.
 * [ROS101: An Intro to the Robot Operating System](https://www.designnews.com/gadget-freak/ros-101-intro-robot-operating-system/107053141061075): A beginner friendly run down.
+* [ROS web tutorial part 1 - rosbridge server and roslibjs](https://msadowski.github.io/ros-web-tutorial-pt1/): An interesting web based approach to working with ROS.
