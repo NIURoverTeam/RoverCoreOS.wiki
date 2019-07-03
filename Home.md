@@ -7,7 +7,7 @@ Welcome to the RoverCoreOS wiki!
 * [Repositories Guide](Repositories-Guide)
 
 ## Crash Courses
-* [TODO: Bash Crash Course](Bash-Crash-Course)
+* [Bash & Linux Crash Course](https://github.com/adugyan/Bash-and-Linux-Development-/wiki)
 * [Git & GitHub Crash Course](Git-&-GitHub-Crash-Course)
 * [ROS Crash Course](ROS-Crash-Course)
 * [I2C Development Crash Course](I2C-Development-Crash-Course)
