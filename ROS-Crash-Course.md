@@ -39,7 +39,13 @@ Note: These are *only* recommendations. If you want, you can certainly do more, 
     * [Visualization with Rviz](http://wiki.ros.org/visualization/Tutorials)
     * [Navigation](http://wiki.ros.org/navigation/Tutorials)
 
+## Tips and Tricks
+
+* Follow the RoverCoreOS README.md instructions to get ready to work with the Rover's code.
+* Make sure you're always running `source /opt/ros/melodic/setup.bash` and `source ~/catkin_ws/devel/setup.bash` before working with ROS. We strongly recommend adding them to the end of your `~/.bashrc` file.
+
 ## Other Links
 * [Robot Ignite Academy](https://www.robotigniteacademy.com/en/path/ros-for-beginners/): Good for if you don't have a machine that can run ROS, tutorials can be run entirely in the browser.
 * [ROS101: An Intro to the Robot Operating System](https://www.designnews.com/gadget-freak/ros-101-intro-robot-operating-system/107053141061075): A beginner friendly run down.
 * [ROS web tutorial part 1 - rosbridge server and roslibjs](https://msadowski.github.io/ros-web-tutorial-pt1/): An interesting web based approach to working with ROS.
+* [Introduction to Simultaneous Localization and Mapping](https://towardsdatascience.com/slam-intro-fd833ef29e4e): Good primer if you want to work on the Autonomous Navigation.
