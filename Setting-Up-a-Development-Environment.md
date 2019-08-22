@@ -23,3 +23,7 @@ Follow the instructions for your current OS. Once installed, consider checking o
 1. Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
 1. Next, follow the [JupyterLab install instructions](https://jupyter.org/install.html) for conda
 1. Then, follow the instructions to install the [ROS Jupyter extension](https://github.com/RoboStack/jupyter-ros#installation-and-dependencies), specifically for JupyterLab
+
+## Editors
+
+We highly recommend installing [Visual Studio Code](https://code.visualstudio.com/) or [Atom](https://atom.io/) to use as your primary code editor. Both are highly customizable and extensible, and have extensions available for ROS.
