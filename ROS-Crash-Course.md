@@ -49,3 +49,4 @@ Note: These are *only* recommendations. If you want, you can certainly do more, 
 * [ROS101: An Intro to the Robot Operating System](https://www.designnews.com/gadget-freak/ros-101-intro-robot-operating-system/107053141061075): A beginner friendly run down.
 * [ROS web tutorial part 1 - rosbridge server and roslibjs](https://msadowski.github.io/ros-web-tutorial-pt1/): An interesting web based approach to working with ROS.
 * [Introduction to Simultaneous Localization and Mapping](https://towardsdatascience.com/slam-intro-fd833ef29e4e): Good primer if you want to work on the Autonomous Navigation.
+* [How does Autonomous Driving Work? An Intro into SLAM](https://towardsdatascience.com/slam-intro-fd833ef29e4e)
