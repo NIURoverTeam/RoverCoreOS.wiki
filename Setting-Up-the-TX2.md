@@ -25,3 +25,5 @@ Instead, try the following:
 1. Go into the directory you just copied and run `sudo ./install.sh`
 1. Now go up a directory and run `sudo ./flash.sh cti/tx2/orbitty mmcblk0p1`
 1. See if it's willing to boot, and cry when it doesn't
+
+Pro tip: use the small 7-in screen to test if it boots. Otherwise you might waste an ungodly amount of time looking at a black screen on one of the other monitors that it will refuse to boot to.
