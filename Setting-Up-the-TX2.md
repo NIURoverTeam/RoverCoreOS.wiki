@@ -21,7 +21,7 @@ Instead, try the following:
     1. Press RESET
     1. Wait 2 seconds, then release RECOVERY
 1. Run `lsusb` and make sure you see a device named `NVidia`
-1. Extract the contents of what you downloaded in step 1 (should be a directory named `CTI-L4T`) above to `~/nvidia/nvidia_sdk/JetPack_4.2.1_Linux_P3310/Linux_for_Tegra/`, substituting versions and what-not as necessary
+1. Extract the contents of what you downloaded in step 1 (should be a directory named `CTI-L4T`) above to `~/nvidia/nvidia_sdk/JetPack_4.2_Linux_P3310/Linux_for_Tegra/`, substituting versions and what-not as necessary
 1. Go into the directory you just copied and run `sudo ./install.sh`
 1. Now go up a directory and run `sudo ./flash.sh cti/tx2/orbitty mmcblk0p1`
 1. See if it's willing to boot, and cry when it doesn't
