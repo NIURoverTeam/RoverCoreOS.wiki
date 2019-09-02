@@ -5,7 +5,8 @@ Welcome to the RoverCoreOS wiki!
 ## Getting Started
 * [Setting Up a Development Environment](Setting-Up-a-Development-Environment)
 * [Repositories Guide](Repositories-Guide)
-* Running ROS on Windows
+* [Running ROS on Windows](https://github.com/NIURoverTeam/RoverCoreOS/wiki/Running-ROS-on-Windows)
+
 ## Crash Courses
 * [Bash & Linux Crash Course](https://github.com/adugyan/Bash-and-Linux-Development-/wiki)
 * [Git & GitHub Crash Course](Git-&-GitHub-Crash-Course)
