@@ -15,15 +15,21 @@ To install the Windows Subsystem for Linux and Bash on Windows, follow [this](ht
 In case you have used the WSL before applying the creators update, you may still have the trusty version (14.04) or the xenial version (16.04). However, to install ros melodic, you need ubuntu bionic 18.04. To check which version is actually installed, start an instance of bash and run lsb_release -a. The output should look like
 
 `$ lsb_release -a`
+
 `No LSB modules are available.`
+
 `Distributor ID: Ubuntu`
+
 `Description:    Ubuntu 18.04.1 LTS`
+
 `Release:        18.04`
+
 `Codename:       bionic`
 
 If it shows an older version, you have to uninstall and then reinstall bash on windows from the windows command line as follows Warning: This will delete all of your existing data in WSL. Make a backup first
 
 `lxrun /uninstall /full /y`
+
 `lxrun /install`
 
 ## Installing ROS
