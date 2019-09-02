@@ -2,7 +2,6 @@
 
 ### Update Windows 10
 
-[Install Ubuntu](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop), preferably version 18.04 Bionic Beaver.
 A recent version of Windows 10 needs to be installed for ROS to work. If you are in doubt, which version is installed go to Settings -> System -> About and check that you have at least Version 1703
 
 ![](https://janbernloehr.de/assets/images/RosOnWsl/WinVersion.png)
@@ -15,11 +14,21 @@ To install the Windows Subsystem for Linux and Bash on Windows, follow [this](ht
 
 In case you have used the WSL before applying the creators update, you may still have the trusty version (14.04) or the xenial version (16.04). However, to install ros melodic, you need ubuntu bionic 18.04. To check which version is actually installed, start an instance of bash and run lsb_release -a. The output should look like
 
-> hjkk
-jj
+`$ lsb_release -a`
+`No LSB modules are available.`
+`Distributor ID: Ubuntu`
+`Description:    Ubuntu 18.04.1 LTS`
+`Release:        18.04`
+`Codename:       bionic`
+
+If it shows an older version, you have to uninstall and then reinstall bash on windows from the windows command line as follows Warning: This will delete all of your existing data in WSL. Make a backup first
+
+`lxrun /uninstall /full /y`
+`lxrun /install`
+
 ## Installing ROS
 
-Once you have a working Linux distro, you can install a version of ROS. We currently target Melodic.
+Since WSL is based on ubuntu, you can follow the official ros installation guide for ubuntu by the word. We currently target Melodic.
 
 * **[ROS Melodic Install Page](http://wiki.ros.org/melodic/Installation)**
 
