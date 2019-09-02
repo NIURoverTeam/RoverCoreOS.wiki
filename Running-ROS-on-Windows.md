@@ -47,7 +47,8 @@ To run applications with graphical output, you need to install an X Server on Wi
 After you have installed VcXsrv, you also need to configure WSL to use it. To do so modify you .bashrc as follows
 
 `echo "export DISPLAY=:0" >> ~/.bashrc`
- `source ~/.bashrc`
+
+`source ~/.bashrc`
 
 Finally, launch VcXsrv from the start menu. You can keep all default settings except Native opengl which needs to be unchecked. Otherwise applications such as rviz will not run as expected.
 
