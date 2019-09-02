@@ -40,4 +40,24 @@ Since WSL is based on ubuntu, you can follow the official ros installation guide
 
 Follow the instructions for your current OS. Once installed, consider checking out our [ROS Crash Course](ROS-Crash-Course).
 
+## Install VcXsrv
 
+To run applications with graphical output, you need to install an X Server on Windows. We prefer, [VcXsrv](https://sourceforge.net/projects/vcxsrv/).
+
+After you have installed VcXsrv, you also need to configure WSL to use it. To do so modify you .bashrc as follows
+
+`echo "export DISPLAY=:0" >> ~/.bashrc`
+`source ~/.bashrc`
+
+Finally, launch VcXsrv from the start menu. You can keep all default settings except Native opengl which needs to be unchecked. Otherwise applications such as rviz will not run as expected.
+
+![](https://janbernloehr.de/assets/images/RosOnWsl/NoNativeOpenGl.PNG)
+
+## Test using Turtle_sim
+
+Make sure you have an X Server installed, configured and running as described above.
+Start a new bash prompt and run
+
+`roslaunch turtle_tf turtle_tf_demo.launch`
+
+You can control the turtle using the arrow keys. Take note that the bash terminal must be selected to control the turtle.
