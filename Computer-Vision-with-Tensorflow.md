@@ -1,3 +1,6 @@
+##Dependencies 
+Before you install Tensorflow and the ROS package in the next step, make sure you have ROS and the required Realsense software installed. The home page [here ](https://github.com/NIURoverTeam/RoverCoreOS) has the instructions for that. 
+
 ## Installation
 The two main things you're going to need to install are TensorFlow and the ROS package that will work with it. 
 
