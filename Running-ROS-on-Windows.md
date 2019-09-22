@@ -34,7 +34,7 @@ If it shows an older version, you have to uninstall and then reinstall bash on w
 
 ## Installing ROS
 
-Since WSL is based on ubuntu, you can follow the official ros installation guide for ubuntu by the word. We currently target Melodic.
+Since WSL is based on ubuntu, we can use the Ubuntu install instructions for [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu), which are copied for convenience below:
 
 ``sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'``
 
@@ -48,7 +48,14 @@ Since WSL is based on ubuntu, you can follow the official ros installation guide
 
 ``rosdep update``
 
-Follow the instructions for your current OS. Once installed, consider checking out our [ROS Crash Course](ROS-Crash-Course).
+```
+echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+
+`sudo apt install python-rosinstall python-rosinstall-generator python-wstool build-essential`
+
+Once installed, consider checking out our [ROS Crash Course](ROS-Crash-Course).
 
 ## Install VcXsrv
 
