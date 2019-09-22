@@ -36,6 +36,8 @@ If it shows an older version, you have to uninstall and then reinstall bash on w
 
 Since WSL is based on ubuntu, we can use the Ubuntu install instructions for [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu), which are copied for convenience below:
 
+`sudo apt-get update -y && sudo apt-get upgrade -y`
+
 ``sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'``
 
 ``curl -sL "http://keyserver.ubuntu.com/pks/lookup?op=get&search=0x421C365BD9FF1F717815A3895523BAEEB01FA116" | sudo apt-key add``
