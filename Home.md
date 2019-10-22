@@ -18,6 +18,7 @@ Welcome to the RoverCoreOS wiki!
 * [Controller Mappings](Controller-Mappings)
 * [Computer Vision with Tensorflow](Computer-Vision-with-Tensorflow)
 * [Setting Up the TX2](Setting-Up-the-TX2)
+* [Setting Up and Using the 3DConnexion SpaceNavigator 3D Mouse](Setting-Up-and-Using-the-3DConnexion-SpaceNavigator-3D-Mouse)
 
 ## Meta
 * Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
