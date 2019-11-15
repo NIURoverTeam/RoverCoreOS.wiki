@@ -20,6 +20,7 @@ Welcome to the RoverCoreOS wiki!
 * [Setting Up the TX2](Setting-Up-the-TX2)
 * [Using the 3DConnexion SpaceNavigator 3D Mouse](Using-the-3DConnexion-SpaceNavigator-3D-Mouse)
 * [Setting up the Networking Equipment](Setting-up-the-Networking-Equipment)
+* [Using AR Tag Tracking](Using-AR-Tag-Tracking)
 
 ## Meta
 * Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
