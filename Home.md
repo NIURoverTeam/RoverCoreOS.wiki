@@ -21,6 +21,7 @@ Welcome to the RoverCoreOS wiki!
 * [Using the 3DConnexion SpaceNavigator 3D Mouse](Using-the-3DConnexion-SpaceNavigator-3D-Mouse)
 * [Setting up the Networking Equipment](Setting-up-the-Networking-Equipment)
 * [Using AR Tag Tracking](Using-AR-Tag-Tracking)
+* [Remote Access of Shatterdome](Remote-Access-of-Shatterdome)
 
 ## Meta
 * Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
