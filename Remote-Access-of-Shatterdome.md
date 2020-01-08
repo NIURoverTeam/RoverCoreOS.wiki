@@ -2,8 +2,8 @@
 
 ## Using SSH
 
-* From WSL or the Windows Command Line: `ssh <username>@10.156.210.33`
 * If you're off-campus, you'll need to install the AnyConnect VPN from [secure.niu.edu](https://secure.niu.edu/+CSCOE+/logon.html), and after it gets installed, connect to `secure.niu.edu` from the client
+* From WSL or the Windows Command Line: `ssh <username>@10.156.210.33`
 
 ## Using TeamViewer
 
