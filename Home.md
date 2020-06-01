@@ -22,6 +22,7 @@ Welcome to the RoverCoreOS wiki!
 * [Setting up the Networking Equipment](Setting-up-the-Networking-Equipment)
 * [Using AR Tag Tracking](Using-AR-Tag-Tracking)
 * [Remote Access of Shatterdome](Remote-Access-of-Shatterdome)
+* [Setting up X11 Forwarding over SSH](Setting-up-X11-Forwarding-over-SSH)
 
 ## Meta
 * Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
