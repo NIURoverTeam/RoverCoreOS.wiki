@@ -8,7 +8,7 @@ Welcome to the RoverCoreOS wiki!
 * [Running ROS on Windows](Running-ROS-on-Windows)
 
 ## Crash Courses
-* [Bash & Linux Crash Course](Bash-Crash-Course)
+* [Bash & Linux Crash Course](Bash-&-Linux-Crash-Course)
 * [Git & GitHub Crash Course](Git-&-GitHub-Crash-Course)
 * [ROS Crash Course](ROS-Crash-Course)
 * [I2C Development Crash Course](I2C-Development-Crash-Course)
