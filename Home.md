@@ -5,10 +5,10 @@ Welcome to the RoverCoreOS wiki!
 ## Getting Started
 * [Setting Up a Development Environment](Setting-Up-a-Development-Environment)
 * [Repositories Guide](Repositories-Guide)
-* [Running ROS on Windows](https://github.com/NIURoverTeam/RoverCoreOS/wiki/Running-ROS-on-Windows)
+* [Running ROS on Windows](Running-ROS-on-Windows)
 
 ## Crash Courses
-* [Bash & Linux Crash Course](https://github.com/adugyan/Bash-and-Linux-Development-/wiki)
+* [Bash & Linux Crash Course](Bash-Crash-Course)
 * [Git & GitHub Crash Course](Git-&-GitHub-Crash-Course)
 * [ROS Crash Course](ROS-Crash-Course)
 * [I2C Development Crash Course](I2C-Development-Crash-Course)
