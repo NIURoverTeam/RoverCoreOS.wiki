@@ -71,7 +71,7 @@ After you have installed VcXsrv, you also need to configure WSL to use it. To do
 
 `source ~/.bashrc`
 
-Finally, launch VcXsrv from the start menu. You can keep all default settings except Native opengl which needs to be unchecked. Otherwise applications such as rviz will not run as expected.
+Finally, launch VcXsrv from the start menu (the application will be called XLaunch). You can keep all default settings except Native opengl which needs to be unchecked. Otherwise applications such as rviz will not run as expected.
 
 ![](https://janbernloehr.de/assets/images/RosOnWsl/NoNativeOpenGl.PNG)
 
