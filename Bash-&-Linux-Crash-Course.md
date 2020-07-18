@@ -56,4 +56,8 @@ The following commands are some frequently used ones that will serve you well as
 
 There are many other commands out there (and eventually you can even make your own commands!), but this list is a good starting point and is sufficient to get a lot done as it is. 
 
+As a final tip, you can auto-complete in the terminal by hitting Tab. For example, let's say you wanted to copy the `test_dir` directory from earlier using cp. To do so, you could type `cp t` and then hit Tab. It will auto-complete as far as it can; if you still have `test_file.txt` from earlier, it will auto-complete up to `cp test_`. If you now hit Tab twice in a row, it will list all completion options (in this case that might look like `test_dir/      test_file.txt`). You can type the beginning of the option you want (e.g. `cp test_d`) and then hit Tab, and it will auto-complete it to `cp test_dir/`. Using this technique can greatly increase your speed once you get the hang of it, but it's not necessary.
+
+***
+
 Once you're done exploring Bash concepts here, consider checking out our [Git & Github Crash Course](https://github.com/NIURoverTeam/RoverCoreOS/wiki/Git-&-GitHub-Crash-Course).
