@@ -27,7 +27,6 @@ Welcome to the RoverCoreOS wiki!
 ## Meta
 * Guide for where documentation goes: [Organizing Documentation](Organizing-Documentation)
 * Guide for how to write documentation: [Guide To Markdown](Guide-To-Markdown)
-
-### Deprecated Wiki Pages
-* [Running ROS on Windows](Running-ROS-on-Windows)
-* [ROS Crash Course](ROS-Crash-Course)
+* Deprecated wiki pages:
+  * [Running ROS on Windows](Running-ROS-on-Windows)
+  * [ROS Crash Course](ROS-Crash-Course)
