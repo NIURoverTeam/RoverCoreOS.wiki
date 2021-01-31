@@ -75,6 +75,10 @@ Finally, launch VcXsrv from the start menu (the application will be called XLaun
 
 ![](https://janbernloehr.de/assets/images/RosOnWsl/NoNativeOpenGl.PNG)
 
+If you'd like to test that your Xserver is working as intended, run the command `xeyes` (`sudo apt install x11-apps` if command not found). You should get a pair of eyes that follow your cursor if everything is functioning. 
+
+> Note: If your xeyes says something like `Authorization required, but no authorization protocol specified  Error: Can't open display: 172.31.80.1:0.0`, try checking `Disable access control` in addition to unchecking `Native opengl`. 
+
 ## Test using Turtle_sim
 
 Make sure you have an X Server installed, configured and running as described above.
